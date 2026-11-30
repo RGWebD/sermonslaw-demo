@@ -23,8 +23,8 @@ d.addEventListener('keydown',e=>{if(e.key==='Escape'&&mn&&mn.classList.contains(
 /* split headings */
 $$('.split-h').forEach(h=>{let i=0;const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=d.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w)){f.appendChild(d.createTextNode(w));return}const o=d.createElement('span');o.className='w';const s=d.createElement('span');s.style.setProperty('--wi',i++);s.textContent=w;o.appendChild(s);f.appendChild(o)});c.replaceWith(f)}else if(c.nodeType===1&&!c.classList.contains('sr')&&c.tagName!=='BR'){if(c.classList.contains('hl')){const o=d.createElement('span');o.className='w';const s=d.createElement('span');s.style.setProperty('--wi',i++);c.replaceWith(o);s.appendChild(c);o.appendChild(s)}else walk(c)}})};walk(h)});
 /* reveals */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');$$('.hl',e.target).forEach(x=>x.classList.add('in'));io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.06});
-$$('[data-r],.split-h,.hl,.sigdraw').forEach(el=>RM?el.classList.add('in'):io.observe(el));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');$$('.hl,.sigdraw',e.target).forEach(x=>x.classList.add('in'));io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.06});
+$$('[data-r],.split-h,.hl').forEach(el=>RM?el.classList.add('in'):io.observe(el));if(RM)$$('.sigdraw').forEach(x=>x.classList.add('in'));
 /* counters (no separators: exact figures) */
 function count(el){const v=+el.dataset.v,dec=+(el.dataset.dec||0);const fmt=x=>dec?x.toFixed(dec):String(Math.round(x));if(RM){el.textContent=fmt(v);return}const t0=performance.now(),D=1800;(function f(t){const k=Math.min(1,(t-t0)/D),e=1-Math.pow(1-k,3);el.textContent=fmt(v*e);if(k<1)requestAnimationFrame(f);else el.textContent=fmt(v)})(t0)}
 const nio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){count(e.target);nio.unobserve(e.target)}}),{threshold:.4});
