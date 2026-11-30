@@ -1,0 +1,56 @@
+# Sermons Law, PLLC
+
+> Sermons Law, PLLC is a multi-practice law firm focusing on the areas of family law, probate and trusts, and general civil litigation. Our divorce lawyers, probate lawyers, and guardianship lawyers help clients throughout Jacksonville, Orange Park, St. Augustine, Green Cove Springs, Yulee, and surrounding areas to protect their families by offering solutions to a wide variety of legal issues ranging from family and marital law to civil disputes and probate administration. Our injury and probate practices span throughout the State of Florida. The goal is simple: superior service and advocacy on behalf of each client.
+
+Note: this is a design preview by RGWebD. Official site: https://sermonsfirm.com
+
+## Key facts
+- Main office: 1543 Kingsley Ave, Suite 18-B, Orange Park, FL 32073 (geo 30.1654067, -81.7279098)
+- San Marco office (as listed on their website): 1844 Atlantic Blvd, Jacksonville, FL 32207, phone (904) 738-7207
+- Main phone: (904) 541-6492
+- Email: info@sermonsfirm.com
+- Hours: Monday–Friday 8:30 AM–5 PM Eastern; closed weekends; appointment required
+- Google rating: 4.9 from 196 reviews
+- Awards: 2023 Best of Clay (Clay Today), Civil Attorney category, First Place Winner: Markus Sermons; 2024 Best of Clay (Clay Today)
+- Service area: Florida and Nationwide; cities named: Jacksonville, Orange Park, St. Augustine, Green Cove Springs, Yulee
+
+## Practice areas
+- [Probate](https://rgwebd.github.io/sermonslaw-demo/probate.html): Probate Administration, Formal Administration, Summary Administration, Disposition Without Administration, Trust Administration
+- [Wills, Trusts, and Estate Planning](https://rgwebd.github.io/sermonslaw-demo/practice-areas.html#estate-planning): Wills, Revocable Trusts, Irrevocable Trusts, Power of Attorney, Designation of Healthcare Surrogates, Living Wills, HIPAA Releases, Qualified Income Trusts, Quit Claim Deeds, Enhanced Life Estate Deeds
+- [Guardianship and Elder Law](https://rgwebd.github.io/sermonslaw-demo/practice-areas.html#guardianship): Guardianship, Guardianship Disputes
+- [Litigation and Dispute Resolution](https://rgwebd.github.io/sermonslaw-demo/practice-areas.html#litigation): Civil Litigation, Breach of Contract, Will Contests, Trust Disputes, Breach of Fiduciary Duty, Failure to Inform and Account
+- [Accidents and Injury](https://rgwebd.github.io/sermonslaw-demo/practice-areas.html#injury): Personal Injury, Wrongful Death, Premises Liability
+- [Divorce and Family](https://rgwebd.github.io/sermonslaw-demo/practice-areas.html#divorce): Divorce, Paternity, Equitable Distribution, Modifications, Injunctions for Protection, Domestication of Foreign Decrees, Name Change
+- [Adoption and Child Custody](https://rgwebd.github.io/sermonslaw-demo/practice-areas.html#custody): Stepparent Adoption, Parenting Plans, Custody Disputes, Temporary Custody by Extended Family Members
+- [Child Support and Alimony](https://rgwebd.github.io/sermonslaw-demo/practice-areas.html#support): Child Support, Department of Revenue Child Support, Alimony
+
+## Florida probate basics (from the firm's probate page)
+- Any interested party can open a case: Beneficiaries; Creditors; The person named as personal representative in the will; Anyone reasonably affected by the outcome of the estate
+- A case begins when a Petition for Administration is filed.
+- Formal administration: estate worth more than $75,000, or a personal representative must be appointed.
+- Summary administration: estate worth less than $75,000, or the decedent has been deceased for more than two years.
+- Average length: four to eight months.
+- Creditors: generally two years from death; 30 days after a Notice to Creditors; 90 days from first publication for creditors who cannot be located.
+
+## People
+- Markus A. Sermons, Esq., Attorney
+- Kyle J. Marcil, Esq., Attorney
+- Jahlysa S. Jenkins, Esq., Attorney
+- Sarah M. Moses, Esq., Attorney
+- Monica A. Ray, Paralegal
+- Maria A. Stewart, Paralegal
+- Trevion O. Sermons, Legal Assistant
+- Tina M. Sermons, Business and Client Services Manager
+
+## Pages
+- [Sermons Law, PLLC](https://rgwebd.github.io/sermonslaw-demo/)
+- [Why Hire Us](https://rgwebd.github.io/sermonslaw-demo/why-hire-us.html)
+- [Practice Areas](https://rgwebd.github.io/sermonslaw-demo/practice-areas.html)
+- [Florida Probate, Step by Step](https://rgwebd.github.io/sermonslaw-demo/probate.html)
+- [Attorneys & Staff](https://rgwebd.github.io/sermonslaw-demo/team.html)
+- [Payments](https://rgwebd.github.io/sermonslaw-demo/payments.html)
+- [FAQ](https://rgwebd.github.io/sermonslaw-demo/faq.html)
+- [Contact & Consultation](https://rgwebd.github.io/sermonslaw-demo/contact.html)
+
+## Notice
+The hiring of a lawyer is an important decision that should not be based solely upon advertisements. This website is for general information and is not legal advice; contacting us does not create an attorney-client relationship.

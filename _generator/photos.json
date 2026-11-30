@@ -1,0 +1,98 @@
+{
+ "office-desk": {
+  "alt": "Sermons Law, PLLC glass nameplate on an office desk",
+  "w": 1600,
+  "h": 1200,
+  "src": "raw/g11.jpg"
+ },
+ "sign-close": {
+  "alt": "Sermons Law, PLLC oval sign on a stone wall above a hedge",
+  "w": 1500,
+  "h": 2000,
+  "src": "raw/g07.jpg"
+ },
+ "sign-wide": {
+  "alt": "Sermons Law, PLLC sign on the stone wall outside the office",
+  "w": 1500,
+  "h": 2000,
+  "src": "raw/g09.jpg"
+ },
+ "law-books": {
+  "alt": "Red Florida Jurisprudence law books on a shelf",
+  "w": 1600,
+  "h": 1200,
+  "src": "raw/g05.jpg"
+ },
+ "bobblehead": {
+  "alt": "An attorney bobblehead figure standing in front of law books",
+  "w": 1171,
+  "h": 659,
+  "src": "raw/g01.jpg"
+ },
+ "team-office": {
+  "alt": "Three members of the Sermons Law team in the office",
+  "w": 1503,
+  "h": 2000,
+  "src": "raw/g04.jpg"
+ },
+ "sponsor": {
+  "alt": "Banner reading Proud sponsor of OPHS Football, Sermons Law, PLLC, Passion and Dependability",
+  "w": 1600,
+  "h": 1023,
+  "src": "raw/g08.jpg"
+ },
+ "award-plaque": {
+  "alt": "Markus Sermons holding the 2023 Best of Clay plaque, Civil Attorney category, First Place Winner",
+  "w": 1571,
+  "h": 2000,
+  "src": "raw/g14.jpg"
+ },
+ "badge-2023": {
+  "alt": "Clay Today 2023 Best of Clay badge",
+  "w": 1499,
+  "h": 1235,
+  "src": "raw/g15.jpg"
+ },
+ "badge-2024": {
+  "alt": "Clay Today 2024 Best of Clay badge",
+  "w": 1501,
+  "h": 1277,
+  "src": "raw/g17.jpg"
+ },
+ "markus": {
+  "alt": "Markus A. Sermons, Esq.",
+  "w": 1597,
+  "h": 1997,
+  "src": "site-img/IMG_4509-scaled.jpg"
+ },
+ "kyle": {
+  "alt": "Kyle J. Marcil, Esq.",
+  "w": 1392,
+  "h": 1740,
+  "src": "site-img/Kyle-Marcil-Esq.jpg"
+ },
+ "jahlysa": {
+  "alt": "Jahlysa S. Jenkins, Esq.",
+  "w": 551,
+  "h": 688,
+  "src": "site-img/jahlysa_original.jpg"
+ },
+ "monica": {
+  "alt": "Monica A. Ray, Paralegal",
+  "w": 1232,
+  "h": 1541,
+  "src": "site-img/Monica-Ray_2-e1746137447862.jpg"
+ },
+ "maria": {
+  "alt": "Maria A. Stewart, Paralegal",
+  "w": 1085,
+  "h": 1356,
+  "src": "site-img/Maria-Stewart.jpg"
+ },
+ "trevion": {
+  "alt": "Trevion O. Sermons, Legal Assistant",
+  "w": 810,
+  "h": 1012,
+  "src": "site-img/Trevion-S2.jpg"
+ }
+}
